@@ -124,7 +124,7 @@ and update `--font-sans`, `--font-heading` or `--font-pixel`.
 | `src/assets/images/` | Page images, grouped by page. Astro optimises them. Config files refer to them as `/images/...` |
 | `public/brand/` | `mark.svg` (desktop) and `mark-alt.svg` (mobile, stats) |
 | `public/favicon.svg` | Favicon |
-| `public/og.png` | Default share image (1200×630) |
+| `public/og.jpg` | Default share image (2816×1472) |
 
 The placeholder customer logos on Home are drawn in code – replace `homePage.logos` in `src/config/pages/home.ts`.
 

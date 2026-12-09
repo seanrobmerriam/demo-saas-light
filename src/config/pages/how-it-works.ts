@@ -18,7 +18,7 @@ export const howItWorksPage = {
     secondaryCta: { label: "Watch a Demo", href: "#video" },
   },
   video: {
-    poster: "/images/how-it-works/video-poster.webp",
+    poster: "/images/how-it-works/video-poster.jpg",
     alt: "Founder smiling at a laptop next to a whiteboard sketch: idea, Vaxnori AI service, build together",
     label: "Play the video",
     /** Add a link to an .mp4 file or a YouTube/Vimeo embed URL. Leave empty to show the "coming soon" note. */

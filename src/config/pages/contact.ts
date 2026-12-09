@@ -57,7 +57,7 @@ export const contactPage = {
     items: [
       { label: "San Francisco", city: "San Francisco", image: "/images/contact/san-francisco.webp", alt: "Map of the Mission District with a pin on 2118 Mission St.", rows: [{ icon: "globe", text: "2118 Mission St. San Francisco, CA 94110" }, { icon: "clock", text: "Front desk Mon-Thu, 10am-5pm" }] },
       { label: "Lisbon", city: "Lisbon", image: "/images/contact/lisbon.webp", alt: "Map of central Lisbon with a pin on Rua da Prata 80", rows: [{ icon: "globe", text: "Rua da Prata 80, 1100-066 Lisboa" }, { icon: "clock", text: "By appointment" }] },
-      { label: "Remote", city: "Remote", image: "/images/contact/remote.webp", alt: "World map with team members working together from anywhere", rows: [{ icon: "users", text: "Team members 11" }, { icon: "clock", text: "9am - 1pm PT overlap" }] },
+      { label: "Remote", city: "Remote", image: "/images/contact/remote.jpg", alt: "World map with team members working together from anywhere", rows: [{ icon: "users", text: "Team members 11" }, { icon: "clock", text: "9am - 1pm PT overlap" }] },
     ] satisfies { label: string; city: string; image: string; alt: string; rows: { icon: LineIconName; text: string }[] }[],
   },
 } as const;

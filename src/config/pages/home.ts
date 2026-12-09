@@ -229,7 +229,7 @@ export const homePage = {
       "Vaxnori AI helped me turn an idea into a real business without getting buried in endless setup tasks. It gave me a clear roadmap, handled the execution, and kept me involved in every important decision.",
     name: "Alex Morgan",
     role: "Founder",
-    image: { src: "/images/home/testimonial-portrait.webp", alt: "Portrait of Alex Morgan" },
+    image: { src: "/images/home/testimonial-portrait.jpg", alt: "Portrait of Alex Morgan" },
     background: "/images/patterns/tiles-orange.webp",
   },
 
