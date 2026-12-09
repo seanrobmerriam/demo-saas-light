@@ -83,7 +83,7 @@ export const careersPage = {
   },
   job: {
     breadcrumb: "Careers",
-    cover: "/images/how-it-works/video-poster.webp",
+    cover: "/images/how-it-works/video-poster.jpg",
     coverAlt: "Founder smiling at a laptop next to a whiteboard sketch",
     compensation: "Compensation",
     details: "Details",

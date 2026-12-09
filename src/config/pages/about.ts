@@ -47,7 +47,7 @@ export const aboutPage = {
       { date: "Jun 2025", text: "The canvas ships - every task in flight visible on one board." },
       { date: "Feb 2026", text: "Workflows and recurring ops open to everyone. 4,000 companies launched." },
     ],
-    image: { src: "/images/about/story.webp", alt: "Two founders reviewing a launch plan together at a desk" },
+    image: { src: "/images/about/story.jpg", alt: "Two founders reviewing a launch plan together at a desk" },
     frame: "/images/patterns/tiles-orange.webp",
   },
   /** Example numbers – replace with your own data. */
@@ -64,10 +64,10 @@ export const aboutPage = {
     title: "Fourteen people, three",
     accent: "time zones",
     members: [
-      { name: "Olivia Mitchell", role: "Founder & CEO", image: "/images/about/team-1.webp" },
-      { name: "Alexander Morgan", role: "AI Systems Engineer", image: "/images/about/team-2.webp" },
-      { name: "Sophia Carter", role: "Product Designer", image: "/images/about/team-3.webp" },
-      { name: "Benjamin Scott", role: "Engineering Lead", image: "/images/about/team-4.webp" },
+      { name: "Olivia Mitchell", role: "Founder & CEO", image: "/images/about/team-1.jpg" },
+      { name: "Alexander Morgan", role: "AI Systems Engineer", image: "/images/about/team-2.jpg" },
+      { name: "Sophia Carter", role: "Product Designer", image: "/images/about/team-3.jpg" },
+      { name: "Benjamin Scott", role: "Engineering Lead", image: "/images/about/team-4.jpg" },
     ],
   },
   cta: {

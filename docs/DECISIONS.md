@@ -23,7 +23,7 @@ This file lists only what is new or different in the Astro version. Linked from 
 - **Content:** blog, careers and legal are content collections (`src/content.config.ts`). The Next.js
   `export const meta` blocks became YAML frontmatter; blog images use Astro's `image()` (relative paths).
 - **Site URL:** `site` in `astro.config.mjs` = `SITE_URL` env, else the Vercel production URL, else `https://example.com`.
-- **Share image:** a static `public/og.png` (1200×630) replaces the Next.js generated images for now.
+- **Share image:** a static `public/og.jpg` (2816×1472) replaces the Next.js generated images for now.
 - **Line icons** are plain SVG strings in `src/components/icons/line-icons.ts` (config files pick them by name).
 - Node `>=22.23.4` (Astro 7 requirement), `.nvmrc` = 22.
 
